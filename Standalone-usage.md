@@ -16,7 +16,7 @@ This usage is for when you want to dedicate a subdomain to hosting files you put
 ![](https://i.judge.sh/Luna/Vn24Q9G9.png)
 5. **fill in CLOUDFLARE_KV_NAMESPACE_ID with that namespace ID you generated above**
 6. run `cross-dotenv node ./dist/cli/cli.js --path path/to/root` - the --path should be the full path to the root of the domain. All files will be uploaded.
-* * If you want to run the upload outside this folder, install the package globally with `npm install -g cloudflare-file-hosting` then use `cfupload --path path/to/root`. Note that all environment variables need to be set.
+* * If you want to run the upload outside this folder, install the package globally with `npm install -g cloudflare-file-hosting` then use `cfupload --path path/to/root`. Note that [all environment variables](https://github.com/judge2020/cloudflare-file-hosting/blob/master/.env.example) need to be set.
 7. Go to the [workers tab](https://dash.cloudflare.com/?zone=workers) of your domain, launch the editor, add a new script (any name you want), then click that new script
 8. copy the code from `dist/worker.js` into the online editor
 9. go to the "resources" tab of the script, click "add binding" for KV namespaces, enter **STATIC_KV** for the variable name, then select the namespace you created earlier and uploaded files to, then click save
