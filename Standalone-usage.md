@@ -10,7 +10,7 @@ This usage is for when you want to dedicate a subdomain to hosting files you put
 
 1. Clone/download this repo
 2. run `npm install` and `npm run dist`
-3. go to the [kv page](https://dash.cloudflare.com/?account=workers/kv-store) and create a namespace with any name you want
+3. go to the [kv page](https://dash.cloudflare.com/?account=workers/kv/namespaces) and create a namespace with any name you want
 4. copy `.env.example` to `.env` and fill in all of that information, along with your CF email and CF **Global API key** 
 * * CLOUDFLARE_ZONE_ID and CLOUDFLARE_ACCOUNT_ID can be obtained from the "overview" page of the domain you want to deploy to
 ![](https://i.judge.sh/Luna/Vn24Q9G9.png)
