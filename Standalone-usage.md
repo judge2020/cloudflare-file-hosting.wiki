@@ -10,7 +10,7 @@ This usage is for when you want to dedicate a subdomain to hosting files you put
 
 1. Clone/download this repo
 2. run `npm install` and `npm run dist`
-3. go to the [kv page](https://dash.cloudflare.com/?account=workers/kv/namespaces) and create a namespace with any name you want
+3. go to the [kv page](https://dash.cloudflare.com/?to=/:account/workers/kv/namespaces) and create a namespace with any name you want
 4. copy `.env.example` to `.env` and fill in all of that information, along with your CF email and CF **Global API key** 
 * * CLOUDFLARE_ZONE_ID and CLOUDFLARE_ACCOUNT_ID can be obtained from the "overview" page of the domain you want to deploy to
 ![](https://i.judge.sh/Luna/Vn24Q9G9.png)
@@ -23,6 +23,6 @@ This usage is for when you want to dedicate a subdomain to hosting files you put
 10. go back to the code tab then click "Save"
 11. Go to the "routes" tab of the editor, add a route for `subdomain.example.com/*` (the subdomain you want) pointing to this script you just created, and deploy it.
 
-Finally, you need a DNS entry for that subdomain.
+Finally, you need a DNS entry for that subdomain:
 
 Go to the DNS tab, add a new A record with the "name" set to the subdomain you want (eg `sub1.example.com` would have the "name" set to `sub1`), then set the target to "192.0.2.1" (the [reserved example IP](https://tools.ietf.org/html/rfc5737)).
